@@ -44,8 +44,3 @@ $ bundle exec rake import -c lunch
 [[images/beverages_populated.png]]
 ***
 [[images/entrees_populated.png]]
-
-
-
-Blog
-About
