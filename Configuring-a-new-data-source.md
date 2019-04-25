@@ -42,10 +42,10 @@ $ touch config/data_sources/lunch/02_entrees.yml
 ---
 target_adapter:   'csv'
 import_folder:    '/tmp/lunch'
+```
 
 Where `target_adapter` defines the source type for the data source, and `import_folder` defines the absolute file path where files containing import data extracted from the data source for loading will be placed on the host filesystem.
 
-```
 ##### config/data_sources/lunch/01_beverages.yml
 
 ```yml
