@@ -15,7 +15,7 @@ To create a new data type (hereafter referred to as a model) in metridoc-rails, 
 1. From the command line at the root of the application, run the following code:
 
 ```ruby
-bundle exec rails generate migration create_$MODELNAME_tables.rb
+bundle exec rails generate migration create_$MODELNAME_tables
 ```
 Where `$MODELNAME` is the name of the model you wish to create, all lower case (example: borrowdirect, keyserver).
 
